@@ -133,6 +133,33 @@
     "location": "Washington Tennis and Education Foundation (WTEF)",
     "featuredDescription": "Social (2.5–3.3) and Competitive (3.4–5.0+) ladders"
   },
+    {
+    "type": "league",
+    "title": "Friday Indoor League",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "status": "upcoming",
+    "season": "fall",
+    "featured": true,
+    "actionType": "registration",
+    "dateRange": "December 11–January 22 (No play December 25 and January 1)",
+    "days": "Fridays",
+    "registrationLabel": "Register for the Full League",
+    "seasonRegistrationLabel": "Register for the Full League",
+    "registrationUrl": "https://app.courtreserve.com/Online/Events/Details/8373/ZEV2MN38373554",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-22",
+    "sessionDates": [
+      "2026-12-11",
+      "2026-12-18",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22"
+    ],
+    "time": "7:00–10:00 PM",
+    "location": "Washington Tennis and Education Foundation (WTEF)",
+    "featuredDescription": "Social (2.5–3.3) and Competitive (3.4–5.0+) ladders"
+  },
   {
   "type": "league",
   "title": "Sunday Outdoor League",
