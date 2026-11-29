@@ -292,15 +292,15 @@
     "homeOrder": 6,
     "featured": false,
     "registrationOpen": true,
-    "eventDate": "2026-11-28",
+    "eventDate": "2026-12-05",
     "time": "10:00–11:45 AM",
     "location": "Rock Creek Tennis Center Outdoor Courts",
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScoE7tfC-xaHBwu0KksTQjnVxjJgQumNKHxhVjb6yUzdcvL2Q/viewform",
     "weeklyRegistrationLabel": "Register",
     "weekly": {
-      "isoDate": "2026-11-28",
+      "isoDate": "2026-12-05",
       "day": "Saturday",
-      "date": "November 28",
+      "date": "December 5",
       "description": "Low Intermediate to High Intermediate"
     }
   },
@@ -310,15 +310,15 @@
     "featured": false,
     "retainFinalSessionUntilManualRemoval": false,
     "registrationOpen": true,
-    "eventDate": "2026-11-28",
+    "eventDate": "2026-12-05",
     "time": "12:00–1:30 PM",
     "location": "Rock Creek Tennis Center Outdoor Courts",
     "registrationUrl": "https://forms.gle/kbMurPUT3DfDQLs28",
     "weeklyRegistrationLabel": "Register",
     "weekly": {
-      "isoDate": "2026-11-28",
+      "isoDate": "2026-12-05",
       "day": "Saturday",
-      "date": "November 28",
+      "date": "December 5",
       "description": "Clinic"
     }
   },
@@ -467,25 +467,6 @@
         "href": "https://photos.app.goo.gl/pamc5Nb8kf9zTEAh9"
       }
     ]
-  },
-  {
-    "type": "social",
-    "title": "Thanksgiving Weekend Open Play at Anacostia",
-    "showOnHome": true,
-    "homeOrder": 7,
-    "homeDescription": "Come play pickleball and celebrate Thanksgiving weekend with the DCPL community. Registration is free.",
-    "featured": false,
-    "registrationOpen": true,
-    "eventDate": "2026-11-29",
-    "time": "9:15 AM–12:30 PM",
-    "location": "Anacostia Outdoor Tennis Courts",
-    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScsNivmQlHmLscZ22OOlil07o6dZHnzXi6qVwCGy0iHTj1Tbg/viewform",
-    "weeklyRegistrationLabel": "Register",
-    "weekly": {
-      "isoDate": "2026-11-29",
-      "day": "Sunday",
-      "date": "November 29"
-    }
   },
   {
     "type": "standings",
