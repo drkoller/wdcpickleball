@@ -552,6 +552,15 @@
     }
     details.className = "featured-event-details";
 
+    if (home && event.homeImage) {
+      const image = document.createElement("img");
+      image.src = event.homeImage;
+      image.alt = event.homeImageAlt;
+      image.loading = "lazy";
+      image.className = "tournament-archive-photo";
+      article.appendChild(image);
+    }
+
     appendTextElement(article, "h3", (home && event.homeTitle) || event.title);
     if (home) {
       const homeDate = parseLocalIsoDate(event.eventDate);

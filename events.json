@@ -137,7 +137,7 @@
     "type": "league",
     "title": "Friday Indoor League",
     "showOnHome": true,
-    "homeOrder": 0,
+    "homeOrder": 1,
     "status": "upcoming",
     "season": "fall",
     "featured": true,
@@ -460,6 +460,31 @@
         "href": "https://photos.app.goo.gl/R3LeMhe2rdWDZcvZ8"
       }
     ]
+  },
+  {
+    "type": "tournament",
+    "title": "HAMILTON Partner Tournament",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "featured": true,
+    "retainFinalSessionUntilManualRemoval": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-18",
+    "displayDate": "January 18, 2027",
+    "time": "8:00 AM–3:00 PM",
+    "location": "Washington Tennis and Education Foundation (WTEF)",
+    "registrationUrl": "https://dcpickleballleague.ticketspice.com/dcpl-hamilton-partner-tournament",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-18",
+      "day": "Monday",
+      "date": "January 18",
+      "description": "MLK Day partner tournament for all skill levels. First-place teams win tickets to HAMILTON."
+    },
+    "homeImage": "images/gallery/dcpl-hamilton-partner-tournament-2027.jpg",
+    "homeImageAlt": "DCPL HAMILTON Partner Tournament flyer: Monday, January 18, 2027 (MLK Day), 8 am to 3 pm, Washington Tennis and Education Foundation. First-place teams win tickets to HAMILTON.",
+    "homeDescription": "Celebrate MLK Day with a day of pickleball, competition, and community! The first-place team in each bracket wins two tickets to HAMILTON, and we will give away HAMILTON merchandise.",
+    "featuredDescription": "Celebrate MLK Day with a day of pickleball, competition, and community at WTEF. There are brackets for every skill level, and every team plays at least 4 games. The first-place team in each bracket wins two tickets to HAMILTON, and we will give away HAMILTON merchandise."
   },
   {
     "type": "tournament",
