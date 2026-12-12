@@ -440,6 +440,25 @@
   },
   {
     "type": "community",
+    "title": "“Nighttime Pickleball Community Shines Bright”",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "featured": false,
+    "homeRecap": true,
+    "displayDate": "November 10, 2026",
+    "summary": "Featured in Theogony",
+    "description": "Alexandria City High School’s student newspaper highlights the players and friendships that make our evening league special. Thank you to student journalists Zoe Woods and Leila Madhani for sharing our story!",
+    "image": "images/gallery/dcpl-0108.jpg",
+    "imageAlt": "DCPL players gathered at night under the court lights at Alexandria City High School",
+    "actions": [
+      {
+        "label": "Read the Story",
+        "href": "https://actheogony.com/13373/features/nighttime-pickleball-community-shines-bright/"
+      }
+    ]
+  },
+  {
+    "type": "community",
     "title": "Game On Gala",
     "showOnHome": true,
     "homeOrder": 4,
