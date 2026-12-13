@@ -319,15 +319,15 @@
     "homeOrder": 6,
     "featured": false,
     "registrationOpen": true,
-    "eventDate": "2026-12-12",
+    "eventDate": "2026-12-19",
     "time": "10:00–11:45 AM",
     "location": "Rock Creek Tennis Center Outdoor Courts",
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScoE7tfC-xaHBwu0KksTQjnVxjJgQumNKHxhVjb6yUzdcvL2Q/viewform",
     "weeklyRegistrationLabel": "Register",
     "weekly": {
-      "isoDate": "2026-12-12",
+      "isoDate": "2026-12-19",
       "day": "Saturday",
-      "date": "December 12",
+      "date": "December 19",
       "description": "Low Intermediate to High Intermediate"
     }
   },
@@ -339,15 +339,15 @@
     "featured": false,
     "retainFinalSessionUntilManualRemoval": false,
     "registrationOpen": true,
-    "eventDate": "2026-12-12",
+    "eventDate": "2026-12-19",
     "time": "12:00–1:30 PM",
     "location": "Rock Creek Tennis Center Outdoor Courts",
     "registrationUrl": "https://forms.gle/kbMurPUT3DfDQLs28",
     "weeklyRegistrationLabel": "Register",
     "weekly": {
-      "isoDate": "2026-12-12",
+      "isoDate": "2026-12-19",
       "day": "Saturday",
-      "date": "December 12",
+      "date": "December 19",
       "description": "Clinic"
     }
   },
