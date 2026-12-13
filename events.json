@@ -136,7 +136,7 @@
     {
     "type": "league",
     "title": "Friday Indoor League",
-    "showOnHome": true,
+    "showOnHome": false,
     "homeOrder": 1,
     "status": "upcoming",
     "season": "fall",
