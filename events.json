@@ -481,6 +481,31 @@
     ]
   },
   {
+    "type": "social",
+    "title": "Dink & Be Merry: DCPL Holiday Open Play",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "homeDisplayUntil": "2026-12-22T20:30:00-05:00",
+    "featured": true,
+    "retainFinalSessionUntilManualRemoval": false,
+    "registrationOpen": true,
+    "eventDate": "2026-12-22",
+    "time": "5:30–8:30 PM",
+    "location": "Rock Creek Tennis Center Outdoor Courts",
+    "registrationUrl": "https://dcpickleballleague.ticketspice.com/dink-be-merry-dcpl-holiday-open-play",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2026-12-22",
+      "day": "Tuesday",
+      "date": "December 22",
+      "description": "Holiday open play with our Sink It in Santa’s Bag target challenge"
+    },
+    "homeImage": "images/gallery/dcpl-holiday-open-play-2026.jpg",
+    "homeImageAlt": "Two pickleball paddles, three yellow balls, and holly on a court at night in front of a net with holiday lights",
+    "homeDescription": "Celebrate the season with a holiday open play under the lights! Take your best shot at our Sink It in Santa’s Bag challenge, and winners take home an Engage hat or bag. Afterward, we’re all going out together.",
+    "featuredDescription": "Come celebrate the season with a holiday open play under the lights! Everyone gets one try at our Sink It in Santa’s Bag target challenge, and winners take home an Engage hat or bag. Afterward, we’re all going out together to keep the celebration going."
+  },
+  {
     "type": "tournament",
     "title": "HAMILTON Partner Tournament",
     "showOnHome": true,
