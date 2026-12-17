@@ -506,6 +506,31 @@
     "featuredDescription": "Come celebrate the season with a holiday open play under the lights! Everyone gets one try at our Sink It in Santa’s Bag target challenge, and winners take home an Engage hat or bag. Afterward, we’re all going out together to keep the celebration going."
   },
   {
+    "type": "social",
+    "title": "The Room Where It Happens: DCPL Open Play",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "homeDisplayUntil": "2027-01-11T22:00:00-05:00",
+    "featured": true,
+    "retainFinalSessionUntilManualRemoval": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-11",
+    "time": "7:15–10:00 PM",
+    "location": "Washington Tennis and Education Foundation (WTEF)",
+    "registrationUrl": "https://dcpickleballleague.ticketspice.com/the-room-where-it-happens",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-11",
+      "day": "Monday",
+      "date": "January 11",
+      "description": "Indoor open play before our HAMILTON Partner Tournament, with a prize for the best outfit"
+    },
+    "homeImage": "images/gallery/dcpl-room-open-play-715pm.jpg",
+    "homeImageAlt": "The Room Where It Happens, DCPL Open Play, Monday, January 11, 7:15-10 pm, Washington Tennis and Education Foundation. The HAMILTON star on a gold background.",
+    "homeDescription": "Join us for an evening of indoor pickleball and mingling as we count down to our HAMILTON Partner Tournament! Dress the part, and the best outfit wins a prize. Everyone is welcome, whether you’re playing in the tournament or not.",
+    "featuredDescription": "Join us for an evening of indoor pickleball and mingling as we count down to our HAMILTON Partner Tournament! Meet new players and potential partners, practice with your tournament partner, and enjoy social and competitive open play. Dress the part, and the best outfit wins a prize. Everyone is welcome, whether you’re playing in the tournament or not."
+  },
+  {
     "type": "tournament",
     "title": "HAMILTON Partner Tournament",
     "showOnHome": true,
