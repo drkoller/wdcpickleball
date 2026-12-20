@@ -308,43 +308,78 @@
       "description": "Four-week skill-focused bootcamp series for Intermediate skill level players (3.0-3.3)"
     }
   },
-  {
+   {
     "type": "clinic",
-    "title": "Saturday Intermediate Clinic & Drill Session",
-    "homeTitle": "Saturday Intermediate Clinic & Drill Session at Rock Creek",
+    "title": "Intermediate Clinic & Drill Session",
+    "homeTitle": "Intermediate Clinic & Drill Session at Rock Creek",
     "showOnHome": true,
     "homeOrder": 6,
+    "homeDisplayUntil": "2027-01-03T11:45:00-05:00",
     "featured": false,
     "registrationOpen": true,
-    "eventDate": "2026-12-19",
     "time": "10:00–11:45 AM",
     "location": "Rock Creek Tennis Center Outdoor Courts",
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScoE7tfC-xaHBwu0KksTQjnVxjJgQumNKHxhVjb6yUzdcvL2Q/viewform",
     "weeklyRegistrationLabel": "Register",
     "weekly": {
-      "isoDate": "2026-12-19",
-      "day": "Saturday",
-      "date": "December 19",
+      "isoDate": "2026-12-27",
+      "day": "Sunday",
+      "date": "Sundays, December 27 & January 3",
       "description": "Low Intermediate to High Intermediate"
     }
   },
-    {
+  {
     "type": "clinic",
     "title": "Beginner & Advanced Beginner Clinics",
     "showOnHome": true,
     "homeOrder": 7,
+    "homeDisplayUntil": "2027-01-03T11:30:00-05:00",
     "featured": false,
-    "retainFinalSessionUntilManualRemoval": false,
     "registrationOpen": true,
-    "eventDate": "2026-12-19",
-    "time": "12:00–1:30 PM",
+    "time": "10:00–11:30 AM",
     "location": "Rock Creek Tennis Center Outdoor Courts",
     "registrationUrl": "https://forms.gle/kbMurPUT3DfDQLs28",
     "weeklyRegistrationLabel": "Register",
     "weekly": {
-      "isoDate": "2026-12-19",
-      "day": "Saturday",
-      "date": "December 19",
+      "isoDate": "2026-12-27",
+      "day": "Sunday",
+      "date": "Sundays, December 27 & January 3",
+      "description": "Clinic"
+    }
+  },
+  {
+    "type": "clinic",
+    "title": "Intermediate Clinic & Drill Session",
+    "showOnHome": false,
+    "featured": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-03",
+    "time": "10:00–11:45 AM",
+    "location": "Rock Creek Tennis Center Outdoor Courts",
+    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScoE7tfC-xaHBwu0KksTQjnVxjJgQumNKHxhVjb6yUzdcvL2Q/viewform",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-03",
+      "day": "Sunday",
+      "date": "January 3",
+      "description": "Low Intermediate to High Intermediate"
+    }
+  },
+  {
+    "type": "clinic",
+    "title": "Beginner & Advanced Beginner Clinics",
+    "showOnHome": false,
+    "featured": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-03",
+    "time": "10:00–11:30 AM",
+    "location": "Rock Creek Tennis Center Outdoor Courts",
+    "registrationUrl": "https://forms.gle/kbMurPUT3DfDQLs28",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-03",
+      "day": "Sunday",
+      "date": "January 3",
       "description": "Clinic"
     }
   },
