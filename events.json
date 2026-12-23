@@ -537,6 +537,31 @@
     "homeDescription": "Celebrate the season with a holiday open play under the lights! Take your best shot at our Sink It in Santa’s Bag challenge, and winners take home an Engage hat or bag. Afterward, we’re all going out together.",
     "featuredDescription": "Come celebrate the season with a holiday open play under the lights! Everyone gets one try at our Sink It in Santa’s Bag target challenge, and winners take home an Engage hat or bag. Afterward, we’re all going out together to keep the celebration going."
   },
+    {
+    "type": "social",
+    "title": "One Last Dink: 2026 Year-End Open Play",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "homeDisplayUntil": "2026-12-30T22:00:00-05:00",
+    "featured": true,
+    "retainFinalSessionUntilManualRemoval": false,
+    "registrationOpen": true,
+    "eventDate": "2026-12-30",
+    "time": "7:00–10:00 PM",
+    "location": "Washington Tennis and Education Foundation (WTEF)",
+    "registrationUrl": "https://dcpickleballleague.ticketspice.com/one-last-dink-2026-year-end-open-play",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2026-12-30",
+      "day": "Wednesday",
+      "date": "December 30",
+      "description": "Indoor year-end open play"
+    },
+    "homeImage": "images/gallery/dcpl-one-last-dink-disco-2026.jpg",
+    "homeImageAlt": "A silver disco ball shaped like a pickleball on a bright yellow background with red, navy, and silver confetti",
+    "homeDescription": "Let’s end 2026 on the courts! Join us indoors for one last open play of the year.",
+    "featuredDescription": "Let’s end 2026 on the courts! Join us indoors for one last open play of the year."
+  },
   {
     "type": "social",
     "title": "The Room Where It Happens: DCPL Open Play",
