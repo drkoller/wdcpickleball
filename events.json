@@ -397,14 +397,10 @@
     "image": "images/gallery/veterans-day-2026.jpg",
     "imageAlt": "DCPL players and a dog in front of the court fence with a Wounded Warrior Project banner at Rock Creek Tennis Center",
     "actions": [
-      {
-        "label": "View Photos",
-        "href": "https://photos.app.goo.gl/o9j4Z3c47VCUTvki8"
-      },
-      {
-        "label": "Donate to WWP",
-        "href": "https://communityfundraising.woundedwarriorproject.org/campaigns/DCPL-Veterans-Day-Open-Play-Fundraiser"
-      }
+    {
+        "label": "Event Recap",
+        "href": "https://www.instagram.com/share/FYpJMfe7l"
+    }
     ]
   },
   {
