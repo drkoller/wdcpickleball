@@ -324,7 +324,7 @@
     "weekly": {
       "isoDate": "2026-12-27",
       "day": "Sunday",
-      "date": "Sundays, December 27 & January 3",
+      "date": "Sunday, January 3",
       "description": "Low Intermediate to High Intermediate"
     }
   },
@@ -343,7 +343,7 @@
     "weekly": {
       "isoDate": "2026-12-27",
       "day": "Sunday",
-      "date": "Sundays, December 27 & January 3",
+      "date": "Sunday, January 3",
       "description": "Clinic"
     }
   },
