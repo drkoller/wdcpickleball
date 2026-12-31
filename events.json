@@ -558,6 +558,31 @@
     "homeDescription": "Let’s end 2026 on the courts! Join us indoors for one last open play of the year.",
     "featuredDescription": "Let’s end 2026 on the courts! Join us indoors for one last open play of the year."
   },
+    {
+    "type": "social",
+    "title": "DCPL Winter Partner Round Robin",
+    "showOnHome": true,
+    "homeOrder": 0,
+    "homeDisplayUntil": "2027-01-09T14:30:00-05:00",
+    "featured": true,
+    "retainFinalSessionUntilManualRemoval": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-09",
+    "time": "10:30 AM",
+    "location": "Rock Creek Tennis Center Outdoor Courts",
+    "registrationUrl": "https://dcpickleballleague.ticketspice.com/dcpl-winter-partner-round-robin",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-09",
+      "day": "Saturday",
+      "date": "January 9",
+      "description": "Outdoor partner round robin with skill level brackets"
+    },
+    "homeImage": "images/gallery/dcpl-winter-partner-round-robin-2027.jpg",
+    "homeImageAlt": "Winter Partner Round Robin. A yellow pickleball wearing a navy knit winter hat on a sunny outdoor court.",
+    "homeDescription": "Let’s take advantage of the mild winter weather! Grab a partner and play together in our outdoor round robin, with brackets by skill level.",
+    "featuredDescription": "Let’s take advantage of the mild winter weather! Grab a partner and play together in our outdoor round robin, with brackets by skill level. Need a partner? Register anyway, and we will try to match you."
+  },
   {
     "type": "social",
     "title": "The Room Where It Happens: DCPL Open Play",
