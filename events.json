@@ -384,6 +384,42 @@
     }
   },
     {
+    "type": "clinic",
+    "title": "Intermediate Clinic & Drill Session",
+    "showOnHome": false,
+    "featured": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-10",
+    "time": "10:00–11:45 AM",
+    "location": "Rock Creek Tennis Center Outdoor Courts",
+    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScoE7tfC-xaHBwu0KksTQjnVxjJgQumNKHxhVjb6yUzdcvL2Q/viewform",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-10",
+      "day": "Sunday",
+      "date": "January 10",
+      "description": "Low Intermediate to High Intermediate"
+    }
+  },
+  {
+    "type": "clinic",
+    "title": "Beginner & Advanced Beginner Clinics",
+    "showOnHome": false,
+    "featured": false,
+    "registrationOpen": true,
+    "eventDate": "2027-01-10",
+    "time": "10:00–11:30 AM",
+    "location": "Rock Creek Tennis Center Outdoor Courts",
+    "registrationUrl": "https://forms.gle/kbMurPUT3DfDQLs28",
+    "weeklyRegistrationLabel": "Register",
+    "weekly": {
+      "isoDate": "2027-01-10",
+      "day": "Sunday",
+      "date": "January 10",
+      "description": "Clinic"
+    }
+  },
+    {
     "type": "social",
     "title": "Veterans Day Open Play & Potluck Fundraiser",
     "showOnHome": true,
