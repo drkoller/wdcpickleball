@@ -3904,3 +3904,18 @@ body {
 .featured-events-home .tournament-archive-card .tournament-archive-actions {
   margin-top: 4px;
 }
+
+/* Home page: guide line and shorter cards on small screens */
+.explore-guide { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 26px; margin: 14px auto 0; color: rgba(255,255,255,.88); font-size: 1.08rem; line-height: 1.6; text-align: center; }
+.explore-guide strong { color: #fff; }
+.explore-guide a { color: #fff; text-decoration: underline; text-underline-offset: 0.18em; }
+@media (max-width: 650px) {
+  .explore-section .explore-grid { gap: 12px; }
+  .explore-section .explore-destination { min-height: 0; padding: 18px; row-gap: 10px; }
+  .explore-section .explore-destination .explore-action { padding-top: 10px; }
+}
+/* Community Highlights: swipe row on phones */
+@media (max-width: 700px) {
+  #home-community-highlights-list { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
+  #home-community-highlights-list > * { flex: 0 0 85%; scroll-snap-align: start; }
+}
